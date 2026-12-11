@@ -1,5 +1,6 @@
 # CircuitFlow
 CircuitFlow is a sandbox game where you.... build things from electrical components.
+fpeeu.github.io/circuitflow
 
 ## Functions
 
