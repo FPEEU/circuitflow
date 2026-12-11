@@ -1,0 +1,11 @@
+Flow License
+Copyright (c) 2026 Protactinium Studio / FPEEU / Flow. All rights reserved.
+
+Summary:
+You are permitted to use, run, record, stream, and publicly discuss this software. You may not modify, fork, redistribute, or sell it.
+
+Terms and Conditions:
+1. Permitted Use: You may download, install, and use this software for personal or non-commercial purposes, as well as create videos, reviews, or commentary about it.
+2. Restrictions: You may not copy, fork, modify, redistribute, sublicense, or sell this software or any derivative works based on it without explicit written permission from the copyright holder.
+3. Enforcement: Unauthorized forks, modifications, or commercial distributions are strictly prohibited and may be subject to takedown requests (including under the DMCA) or platform removal.
+4. Disclaimer of Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE.
