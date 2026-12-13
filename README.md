@@ -1,6 +1,6 @@
 # CircuitFlow
 
-[![Launch CircuitFlow](https://img.shields.io/badge/▶_Launch-89b4fa?style=for-the-badge&labelColor=24273a)](https://fpeeu.github.io/circuitflow/)
+[![Launch CircuitFlow](https://img.shields.io/badge/LAUNCH-CircuitFlow-1d2229?style=for-the-badge&labelColor=14171c&logoColor=e6e9ef)](https://fpeeu.github.io/circuitflow/)
 
 CircuitFlow is a sandbox game where you build stuff using electrical components. From simple logic gates to more complex circuits, you can experiment with different components and see what you can create.
 
