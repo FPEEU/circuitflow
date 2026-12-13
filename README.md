@@ -1,19 +1,24 @@
 # CircuitFlow
-CircuitFlow is a sandbox game where you.... build things from electrical components.
-fpeeu.github.io/circuitflow
 
-## Functions
+[![Launch CircuitFlow](https://img.shields.io/badge/▶_Launch-89b4fa?style=for-the-badge&labelColor=24273a)](https://fpeeu.github.io/circuitflow/)
 
-**Circuits:**
-The main function of this game is, well, electrical components like:
-1. Logic Gates
-2. Math Components
-3. Connectors
-4. Fun Components
+CircuitFlow is a sandbox game where you build stuff using electrical components. From simple logic gates to more complex circuits, you can experiment with different components and see what you can create.
 
-**Things:**
-1. Infinite World (it's not procedural, so idk why I'm mentioning this)
-2. Uhhh, Move, Rotate, Scale (no, I shouldn't mention it, it's basic, but where's the fun)
-3. Yeah, just play it
+---
 
-Well, flowflowflowflowflow
+## Features
+
+### Components
+
+There are different types of components you can use to build your circuits:
+
+- **Logic Gates:** AND, OR, XOR, NAND, NOR, NOT, and more.
+- **Math Components:** Adders, subtractors, ALUs, and other mathematical components.
+- **Connectors:** Things that help you connect your components.
+- **Other Components:** Various extra components for different purposes.
+
+### Other Stuff
+
+- **Infinite World:** An infinite building space. Not procedurally generated, so idk why I'm mentioning this.
+- **Move, Rotate & Scale:** Transform your components however you want.
+- **Sandbox Gameplay:** Just build stuff and experiment. That's pretty much it.
